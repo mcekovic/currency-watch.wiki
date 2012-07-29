@@ -1,1 +1,3 @@
-Welcome to the currency-watch wiki!
+Welcome to the Currency Wtch wiki!
+
+[TODO](TODO)
