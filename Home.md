@@ -1,4 +1,4 @@
-### Welcome to the Currency Watch wiki!
+### Welcome to Currency Watch wiki!
 
 Currency Watch shows currency chart for foreign currencies in Serbian Dinars (RSD).
 
