@@ -1,1 +1,0 @@
-[![Build Status](https://travis-ci.org/mcekovic/currency-watch.svg?branch=master)](https://travis-ci.org/mcekovic/currency-watch)
