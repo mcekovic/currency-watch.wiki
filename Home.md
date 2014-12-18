@@ -7,3 +7,5 @@ Currency Watch has Java desktop application ([Java SE 8](http://www.oracle.com/t
 Currency Watch has also a web application UI.
 
 Currency Watch is my 'pet project'.
+
+[![Build Status](https://travis-ci.org/mcekovic/currency-watch.svg?branch=master)](https://travis-ci.org/mcekovic/currency-watch)
